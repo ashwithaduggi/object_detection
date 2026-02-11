@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Object Detection</h1>
+
+<button onclick="startDetection()">Start Detection</button>
+
+<script>
+function startDetection() {
+    fetch("/start", {method: "POST"})
+    .then(r => r.json())
+    .then(d => alert(d.status));
+}
+</script>
+
+</body>
+</html>

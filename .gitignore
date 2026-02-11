@@ -1,0 +1,39 @@
+# ================= Python =================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ================= Virtual Environment =================
+.venv/
+venv/
+env/
+
+# ================= IDE Files (PyCharm, VSCode) =================
+.idea/
+.vscode/
+
+# ================= OS Files =================
+.DS_Store
+Thumbs.db
+
+# ================= Credentials & Secrets =================
+client_secrets.json
+credentials.json
+drive_creds.json
+mycreds.txt
+*.json
+
+# ================= Large Model Files =================
+*.pt
+*.h5
+*.onnx
+
+# ================= Data Files (Optional - remove if you want to upload CSV) =================
+data/
+*.csv
+
+# ================= Temp & Cache =================
+.cache/
+temp/
