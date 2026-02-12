@@ -25,23 +25,6 @@ def run_pipeline():
 
 
 
-'''def run_pipeline():
-    print("🚀 Detection started...")
-
-    data = detect_objects()
-    print("✅ Detection finished:", data)
-
-    csv_file, session_time = save_to_csv(data)
-
-    try:
-        file_id = upload_to_drive(csv_file)
-        print("☁️ Uploaded to Google Drive:", file_id)
-    except Exception as e:
-        print("❌ Google Drive upload failed:", e)
-
-    print("🎯 Session completed:", session_time)'''
-
-
 # ---------------- ROUTES ----------------
 
 @app.route("/")
@@ -82,31 +65,4 @@ if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=False)
 
 
-
-
-'''from flask import Flask, render_template, jsonify
-from detector import detect_objects
-from csv_manager import save_to_csv
-from drive_uploader import upload_to_drive
-import threading
-
-app = Flask(__name__)
-
-def run_pipeline():
-    data = detect_objects()
-    csv_file, session_time = save_to_csv(data)
-    file_id = upload_to_drive(csv_file)
-    print(f"Session {session_time} uploaded. File ID: {file_id}")
-
-@app.route("/")
-def index():
-    return render_template("index.html")
-
-@app.route("/start", methods=["POST"])
-def start():
-    threading.Thread(target=run_pipeline, daemon=True).start()
-    return jsonify({"status": "Detection Started"})
-
-if __name__ == "__main__":
-    app.run(debug=True, use_reloader=False)'''
 
